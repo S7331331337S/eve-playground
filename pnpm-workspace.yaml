@@ -1,0 +1,6 @@
+packages:
+  - apps/*
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
